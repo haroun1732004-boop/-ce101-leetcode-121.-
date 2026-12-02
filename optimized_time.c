@@ -9,7 +9,11 @@ int maxProfit(int *prices, int pricesSize) {
     int best = 0;             
 
     for (int i = 1; i < pricesSize; i++) {
+<<<<<<< HEAD
         int profit = prices[i] - minPrice; 
+=======
+        int profit = prices[i] - minPrice;
+>>>>>>> fd7e05f3b44450a492ed114f0e0487f3eb3583f2
         if (profit > best) {
             best = profit;
         }
