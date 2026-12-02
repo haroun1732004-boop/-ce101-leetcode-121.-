@@ -1,5 +1,5 @@
 # -ce101-leetcode-121.-
-Question 1 – Big O, Time Complexity, and Space Complexity (20 points)
+Question 1 – Big O, Time Complexity, and Space Complexity 
 A. Define time complexity. What does input size n represent?
 Time complexity describes how the number of operations performed by a program increases when the input becomes larger.
 
@@ -17,4 +17,4 @@ Big O notation describes how an algorithm's workload grows as the input size inc
 - O(1) – Constant: The number of operations stays approximately the same regardless of input size.
 - O(n) – Linear: The number of operations increases proportionally with the input size.
 - O(n²) – Quadratic: The number of operations grows approximately with the square of the input size.
-- 
+  
