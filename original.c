@@ -1,12 +1,12 @@
 #include <stdio.h>
 
-/* Starter version for LeetCode 121. Compile with GCC in C99 mode. */
+
 int maxProfit(int *prices, int pricesSize) {
     if (pricesSize < 2) {
         return 0;
     }
 
-    int bestForBuy[pricesSize]; /* C99 variable-length array */
+    int bestForBuy[pricesSize]; 
 
     for (int buy = 0; buy < pricesSize; buy++) {
         bestForBuy[buy] = 0;
@@ -37,4 +37,3 @@ int main(void) {
     printf("Test 2: %d\n", maxProfit(prices2, n2));
     return 0;
 }
-
